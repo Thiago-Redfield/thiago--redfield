@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora IMC</title>
+
+    <link rel="stylesheet" href="estilo.css">
+    <script src="calculadora.js"></script>
+</head>
+<body class="white">
+    <div>
+        <header>Calculadora IMC</header>
+
+        <ul>
+
+            <li>
+                <h5>Digite o seu Peso: </h5>
+                <input type="number" name="txtpeso" id="txtpeso">
+            </li>
+
+            <li>
+                <h5>Digite sua Altura: </h5>
+                <input type="number" name="txtaltura" id="txtaltura">
+            </li>
+
+            <li>
+                <button onclick="calculadoraIMC()"> Calcular </button>
+            </li>
+            
+            <li>
+                <button onclick="limparCampos()" style="background-color: red;"> Limpar </button>
+            </li>
+
+            <li>
+                <h5>Classificação OMS</h5>
+                <input type="text" name="txtresultado" id="txtresultado">
+            </li>
+
+        </ul>
+
+        <footer>
+            Desenvolvido por <br>
+            <a href="https://github.com/Thiago-Redfield/Calculadora-IMC"
+            >T.M.R</a>
+        </footer>
+    </div>
+</body>
+</html>
